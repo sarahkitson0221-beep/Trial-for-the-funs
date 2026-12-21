@@ -4,7 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Deadline Tracker</title>
+
+  
+<style>
+  h1 { color: lightpink; }
+  body { background-color: lightgreen; }
+  button {
+  background-color: purple; 
+  color: white; 
+  border-radius: 9999px; 
+  padding: 5px; }
+</style>  
 </head>
+  
 <body>
   <h1>My Deadlines</h1>
   <input
@@ -15,12 +27,17 @@
     type="date" 
     min="2027-01-01" max="2027-12-31"
     />
-  <button>Add Deadline</button>
+  <button id="addBtn">Add Deadline</button>
   <ul> </ul>
+
+<script>
+  const element = document.getElementById("addBtn");
+  console.log (element); 
+</script>
 </body>
 </html>
 
-    
+
 
 
 
